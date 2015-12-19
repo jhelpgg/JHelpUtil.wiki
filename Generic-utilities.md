@@ -28,4 +28,8 @@ Is class that help for compute hash code. Simple example :
         }
     }
 
+## Utilities
 
+[jhelp.util.Utilities](https://github.com/jhelpgg/JHelpUtil/blob/master/src/jhelp/util/Utilities.java)
+
+In this class, has the name indicates, you can find some utilities. Look code and Javadoc to have the list and explanation. 
