@@ -7,7 +7,7 @@ This repository is important, I use it in others repositories and in my own proj
 I maintain it, update it frequently.
 
 You will find :
-* [Some generics utilities][https://github.com/jhelpgg/JHelpUtil/wiki/Generic-utilities]
+* [Some generics utilities](https://github.com/jhelpgg/JHelpUtil/wiki/Generic-utilities)
 * Cache manipulation
 * Dynamic class loading
 * Dynamic compiler tool
