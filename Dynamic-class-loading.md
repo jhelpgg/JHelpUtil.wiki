@@ -110,3 +110,20 @@ In "hart" system , we load plug-in jar like that :
         return this.plugins.get(pluginName);
     }
 
+Now it plugin it-slef implements the interface **Plugin**, for example implementation named **com.example.plugin.MyPlugin**, the jar name name is **MyPlugin.jar**.
+The hierarchy inside **MyPlugin.jar** : 
+
+    MyPlugin.jar
+        |-com
+        |    |-example
+        |         |-plugin
+        |             |-MyPlugin.class
+    ....
+        |-MyPlugin.jar
+        |    |-plugin
+    ...
+
+Inside plugin file : 
+
+    com.example.plugin.MyPlugin
+
