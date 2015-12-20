@@ -8,7 +8,7 @@ I maintain it, update it frequently.
 
 You will find :
 * [Some generics utilities](https://github.com/jhelpgg/JHelpUtil/wiki/Generic-utilities)
-* Cache manipulation
+* [Cache manipulation](https://github.com/jhelpgg/JHelpUtil/wiki/Cache-manipulation)
 * Dynamic class loading
 * Dynamic compiler tool
 * Debug utility
